@@ -1,0 +1,1 @@
+export function Learning(){return <><div className="module-heading"><div><p className="eyebrow">YOUR COURSES</p><h1>My Learning</h1></div></div><div className="learning-filter"><button className="active">In progress</button><button>Completed</button><button>Saved</button></div></>}

@@ -1,0 +1,1 @@
+export default function ProgressBar({value=0,color='#7667f5',label}){return <div className="skill-row"><div><span>{label}</span><b>{value}%</b></div><div className="progress-track"><i style={{width:`${value}%`,background:color}}/></div></div>}

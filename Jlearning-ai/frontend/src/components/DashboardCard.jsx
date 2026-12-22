@@ -1,0 +1,1 @@
+export default function DashboardCard({title,value,detail,icon:Icon,color='purple'}){return <div className="dashboard-card"><div className={`card-icon ${color}`}>{Icon&&<Icon size={20}/>}</div><div><p>{title}</p><h3>{value}</h3>{detail&&<small>{detail}</small>}</div></div>}

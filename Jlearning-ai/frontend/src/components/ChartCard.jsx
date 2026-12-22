@@ -1,0 +1,1 @@
+export default function ChartCard({title,action,children,className=''}){return <section className={`panel ${className}`}><div className="panel-head"><h2>{title}</h2>{action&&<button>{action}</button>}</div>{children}</section>}

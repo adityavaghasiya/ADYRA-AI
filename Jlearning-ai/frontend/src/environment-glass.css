@@ -1,0 +1,199 @@
+npm/* Whole-site architectural environment */
+body,
+#root{
+  background:
+    linear-gradient(135deg,rgba(232,224,212,.64),rgba(185,181,174,.38)),
+    url('https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=2200&q=88') center/cover fixed no-repeat!important;
+}
+.dashboard-shell{
+  position:relative;
+  isolation:isolate;
+  background:
+    linear-gradient(135deg,rgba(232,224,212,.42),rgba(21,21,21,.48)),
+    url('https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=2200&q=88') center/cover fixed no-repeat!important;
+}
+.dashboard-shell::before{
+  z-index:-1!important;
+  background:
+    linear-gradient(90deg,rgba(9,10,18,.72),rgba(9,10,18,.42)),
+    linear-gradient(rgba(255,255,255,.018) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.018) 1px,transparent 1px)!important;
+  backdrop-filter:blur(1px);
+}
+.dashboard-main{
+  background:rgba(8,9,18,.82)!important;
+  backdrop-filter:blur(14px) saturate(112%)!important;
+}
+.topbar{
+  background:rgba(14,15,28,.78)!important;
+  backdrop-filter:blur(18px)!important;
+  border-bottom:1px solid rgba(255,255,255,.10)!important;
+}
+.page-content{background:transparent!important}
+.sidebar{
+  background:rgba(10,11,21,.82)!important;
+  backdrop-filter:blur(22px) saturate(120%)!important;
+  border-right:1px solid rgba(255,255,255,.11)!important;
+}
+
+.auth-page{
+  position:relative!important;
+  isolation:isolate;
+  background:
+    linear-gradient(135deg,rgba(232,224,212,.56),rgba(185,181,174,.24)),
+    url('https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=2200&q=88') center/cover fixed no-repeat!important;
+}
+.auth-page::before{
+  content:"";
+  position:absolute;
+  inset:18px;
+  z-index:-1;
+  border-radius:24px;
+  background:rgba(255,255,255,.12);
+  backdrop-filter:blur(2px);
+  pointer-events:none;
+}
+.auth-art{
+  background:
+    linear-gradient(135deg,rgba(232,224,212,.48),rgba(21,21,21,.58)),
+    url('https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1500&q=88') center/cover no-repeat!important;
+  border:1px solid rgba(255,255,255,.52)!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.70)!important;
+  backdrop-filter:blur(12px)!important;
+}
+.auth-art::before{
+  background:rgba(255,255,255,.10)!important;
+  border-color:rgba(255,255,255,.30)!important;
+}
+.auth-art::after{
+  background:radial-gradient(circle at 35% 28%,#fff 0 3%,#ded6c9 4% 10%,#a99f91 11% 23%,#5e584f 24% 44%,transparent 45%)!important;
+  box-shadow:-20px -18px 70px rgba(232,224,212,.28)!important;
+}
+.auth-art h2,.auth-art b,.auth-art small,.auth-art .brand-lockup b{color:#fff!important;text-shadow:0 2px 18px rgba(21,21,21,.28)!important}
+.auth-art .eyebrow{color:#f1eadf!important}
+.auth-form{
+  background:linear-gradient(135deg,rgba(244,243,239,.88),rgba(232,224,212,.74))!important;
+  backdrop-filter:blur(22px) saturate(125%)!important;
+  -webkit-backdrop-filter:blur(22px) saturate(125%)!important;
+  border:1px solid rgba(255,255,255,.58)!important;
+}
+.onboarding{
+  background:
+    linear-gradient(135deg,rgba(232,224,212,.62),rgba(185,181,174,.32)),
+    url('https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=2200&q=88') center/cover fixed no-repeat!important;
+}
+.onboard-card{
+  background:rgba(244,243,239,.82)!important;
+  border:1px solid rgba(255,255,255,.72)!important;
+  backdrop-filter:blur(22px) saturate(125%)!important;
+}
+
+@media(max-width:700px){
+  body,#root,.dashboard-shell,.auth-page,.onboarding{background-attachment:scroll!important}
+  .auth-page::before{inset:0;border-radius:0}
+  .auth-form{background:rgba(244,243,239,.90)!important}
+}
+
+/* Premium architectural background and outer glass frame */
+.premium-home{
+  position:relative;
+  isolation:isolate;
+  min-height:100vh;
+  padding:34px 0 48px!important;
+  background:
+    linear-gradient(115deg,rgba(232,224,212,.30),rgba(21,21,21,.10)),
+    url('https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=2200&q=88') center/cover fixed no-repeat!important;
+}
+
+.premium-home::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-2;
+  background:
+    radial-gradient(circle at 68% 18%,rgba(255,246,226,.42),transparent 27%),
+    linear-gradient(180deg,rgba(232,224,212,.10),rgba(62,55,48,.18));
+  backdrop-filter:blur(1.5px);
+}
+
+.premium-home::after{
+  content:"";
+  position:absolute;
+  left:-8%;
+  right:-8%;
+  bottom:-12%;
+  height:30%;
+  z-index:-1;
+  background:linear-gradient(180deg,transparent,rgba(42,36,31,.18));
+  filter:blur(18px);
+  pointer-events:none;
+}
+
+.premium-shell{
+  position:relative;
+  z-index:2;
+  width:min(1320px,90vw)!important;
+  margin:0 auto!important;
+  padding:12px 12px 8px!important;
+  border:1px solid rgba(255,255,255,.72)!important;
+  border-radius:32px!important;
+  background:linear-gradient(135deg,rgba(255,255,255,.23),rgba(255,255,255,.10))!important;
+  box-shadow:
+    0 35px 100px rgba(48,43,38,.24),
+    0 8px 28px rgba(255,255,255,.16),
+    inset 0 1px 1px rgba(255,255,255,.88),
+    inset 0 -1px 1px rgba(255,255,255,.18)!important;
+  backdrop-filter:blur(22px) saturate(125%)!important;
+  -webkit-backdrop-filter:blur(22px) saturate(125%)!important;
+  overflow:hidden;
+}
+
+.premium-shell::before{
+  content:"";
+  position:absolute;
+  left:-12%;
+  top:-24%;
+  width:55%;
+  height:44%;
+  border-radius:50%;
+  background:linear-gradient(135deg,rgba(255,255,255,.38),rgba(255,255,255,0));
+  transform:rotate(-8deg);
+  filter:blur(14px);
+  pointer-events:none;
+}
+
+.premium-shell::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  border-radius:inherit;
+  background:
+    linear-gradient(105deg,rgba(255,255,255,.13) 0%,transparent 18%,transparent 78%,rgba(255,255,255,.08) 100%),
+    linear-gradient(180deg,rgba(255,255,255,.05),transparent 28%);
+  pointer-events:none;
+  z-index:-1;
+}
+
+.premium-navbar{
+  position:relative;
+  z-index:5;
+  box-shadow:0 10px 30px rgba(21,21,21,.12)!important;
+}
+
+@media (max-width:900px){
+  .premium-home{padding:18px 0 30px!important}
+  .premium-shell{width:94vw!important;border-radius:24px!important}
+}
+
+@media (max-width:600px){
+  .premium-home{
+    padding:8px 0 18px!important;
+    background-position:center!important;
+  }
+  .premium-shell{
+    width:calc(100vw - 16px)!important;
+    border-radius:20px!important;
+    backdrop-filter:blur(16px) saturate(120%)!important;
+    -webkit-backdrop-filter:blur(16px) saturate(120%)!important;
+  }
+}
